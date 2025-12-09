@@ -178,10 +178,10 @@
                 class="bg-white rounded-3xl shadow-xl overflow-hidden hover:scale-105 transition-transform duration-300 cursor-pointer">
                 <img src="/images/prod1.jpg" class="w-full h-64 object-cover" alt="">
                 <div class="p-6">
-                    <h3 class="text-xl font-semibold mb-2">Rollo Pandan</h3>
-                    <p class="text-gray-600 mb-4">Aroma pandan yang harum dengan isian kelapa manis.</p>
+                    <h3 class="text-xl font-semibold mb-2">Oreo Cream Roll</h3>
+                    <p class="text-gray-600 mb-4">Dadar gulung lembut berwarna hijau dengan isian krim oreo yang manis dan creamy. Perpaduan kulit pandan dan remahan oreo memberikan sensasi gurih-manis yang unik dan modern. Cocok untuk penggemar rasa cookies & cream.</p>
 
-                    <button onclick="addToCart(1, 'Rollo Pandan', 15000, '/images/prod1.jpg')"
+                    <button onclick="addToCart(1, 'Oreo Cream Roll', 15000, '/images/prod1.jpg')"
                         class="px-5 py-2 bg-black text-white rounded-lg hover:bg-gray-800">
                         Add to Cart
                     </button>
@@ -193,10 +193,10 @@
                 class="bg-white rounded-3xl shadow-xl overflow-hidden hover:scale-105 transition-transform duration-300 cursor-pointer">
                 <img src="/images/prod2.jpg" class="w-full h-64 object-cover" alt="">
                 <div class="p-6">
-                    <h3 class="text-xl font-semibold mb-2">Rollo Coklat</h3>
-                    <p class="text-gray-600 mb-4">Cita rasa coklat yang lembut dan manis.</p>
+                    <h3 class="text-xl font-semibold mb-2">Original Kelapa Gula Merah</h3>
+                    <p class="text-gray-600 mb-4">Varian klasik dengan isian kelapa parut yang dimasak bersama gula merah asli, menghasilkan rasa manis legit dan aroma khas Nusantara. Kulit dadar yang lembut berpadu sempurna dengan isian tradisional yang kaya cita rasa.</p>
 
-                    <button onclick="addToCart(2, 'Rollo Coklat', 15000, '/images/prod2.jpg')"
+                    <button onclick="addToCart(2, 'Original Kelapa Gula Merah', 15000, '/images/prod2.jpg')"
                         class="px-5 py-2 bg-black text-white rounded-lg hover:bg-gray-800">
                         Add to Cart
                     </button>
@@ -208,10 +208,10 @@
                 class="bg-white rounded-3xl shadow-xl overflow-hidden hover:scale-105 transition-transform duration-300 cursor-pointer">
                 <img src="/images/prod3.jpg" class="w-full h-64 object-cover" alt="">
                 <div class="p-6">
-                    <h3 class="text-xl font-semibold mb-2">Rollo Red Velvet</h3>
-                    <p class="text-gray-600 mb-4">Warna cantik dengan sensasi red velvet lembut.</p>
+                    <h3 class="text-xl font-semibold mb-2">Strawberry Cream Roll</h3>
+                    <p class="text-gray-600 mb-4">Dadar gulung berwarna merah muda yang lembut dengan isian krim stroberi yang segar dan manis. Sentuhan saus stroberi di atasnya membuat rasa semakin menyegarkan dan cocok untuk pecinta dessert fruity.</p>
 
-                    <button onclick="addToCart(3, 'Rollo Red Velvet', 15000, '/images/prod3.jpg')"
+                    <button onclick="addToCart(3, 'Strawberry Cream Roll', 15000, '/images/prod3.jpg')"
                         class="px-5 py-2 bg-black text-white rounded-lg hover:bg-gray-800">
                         Add to Cart
                     </button>
@@ -223,10 +223,10 @@
                 class="bg-white rounded-3xl shadow-xl overflow-hidden hover:scale-105 transition-transform duration-300 cursor-pointer">
                 <img src="/images/prod4.jpg" class="w-full h-64 object-cover" alt="">
                 <div class="p-6">
-                    <h3 class="text-xl font-semibold mb-2">Rollo Keju</h3>
-                    <p class="text-gray-600 mb-4">Taburan keju melimpah dengan isian manis.</p>
+                    <h3 class="text-xl font-semibold mb-2">Pandan Milk Roll</h3>
+                    <p class="text-gray-600 mb-4">Varian lembut dengan kulit pandan yang harum dan isian krim susu kental manis yang creamy. Kombinasi rasa pandan alami dan susu yang kaya menciptakan sensasi manis segar yang memanjakan lidah.</p>
 
-                    <button onclick="addToCart(4, 'Rollo Keju', 15000, '/images/prod4.jpg')"
+                    <button onclick="addToCart(4, 'Pandan Milk Roll', 15000, '/images/prod4.jpg')"
                         class="px-5 py-2 bg-black text-white rounded-lg hover:bg-gray-800">
                         Add to Cart
                     </button>
@@ -238,10 +238,10 @@
                 class="bg-white rounded-3xl shadow-xl overflow-hidden hover:scale-105 transition-transform duration-300 cursor-pointer">
                 <img src="/images/prod5.jpg" class="w-full h-64 object-cover" alt="">
                 <div class="p-6">
-                    <h3 class="text-xl font-semibold mb-2">Rollo Strawberry</h3>
-                    <p class="text-gray-600 mb-4">Rasa segar strawberry dengan warna cantik.</p>
+                    <h3 class="text-xl font-semibold mb-2">Chocolate Lava Roll</h3>
+                    <p class="text-gray-600 mb-4">Varian istimewa dengan kulit dadar lembut yang membungkus isian cokelat pekat dan lumer. Rasa cokelat meleleh yang kaya dan gurih memberikan pengalaman premium di setiap gigitan.</p>
 
-                    <button onclick="addToCart(5, 'Rollo Strawberry', 15000, '/images/prod5.jpg')"
+                    <button onclick="addToCart(5, 'Chocolate Lava Roll', 15000, '/images/prod5.jpg')"
                         class="px-5 py-2 bg-black text-white rounded-lg hover:bg-gray-800">
                         Add to Cart
                     </button>
@@ -253,10 +253,10 @@
                 class="bg-white rounded-3xl shadow-xl overflow-hidden hover:scale-105 transition-transform duration-300 cursor-pointer">
                 <img src="/images/prod6.jpg" class="w-full h-64 object-cover" alt="">
                 <div class="p-6">
-                    <h3 class="text-xl font-semibold mb-2">Rollo Original</h3>
-                    <p class="text-gray-600 mb-4">Rasa klasik dengan gula merah asli.</p>
+                    <h3 class="text-xl font-semibold mb-2">Matcha Cream Roll</h3>
+                    <p class="text-gray-600 mb-4">Varian tradisional yang diperkaya dengan aroma matcha autentik dan isian krim teh hijau yang lembut. Kulit dadar yang halus berpadu dengan rasa teh hijau yang khas dan menenangkan.</p>
 
-                    <button onclick="addToCart(6, 'Rollo Original', 15000, '/images/prod6.jpg')"
+                    <button onclick="addToCart(6, 'Matcha Cream Roll', 15000, '/images/prod6.jpg')"
                         class="px-5 py-2 bg-black text-white rounded-lg hover:bg-gray-800">
                         Add to Cart
                     </button>
